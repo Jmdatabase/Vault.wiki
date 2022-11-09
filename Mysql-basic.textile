@@ -9,7 +9,13 @@ windows 平台
 2、用户登录与退与
    mysql -uroot -p
   exit
- 3、表的基本操作
+ 3、表的基本操作（命令不区分大小写）
    show databases;  查看所有表
-   use database xxx;  使用xxx数据库表
-   
+   use database xxx;  使用xxx数据库
+   show tables;   查看xxx数据库中的表
+4、
+   DQL：数据查询语言(slect查询语句）
+   DML：数据操作语言（增删改查：insert,delete,update）->针对表中的数据操作
+   DDL：数据定义语言（createt、drop、alter）->针对表的结构操作
+   TCL：事务控制语言（commit、rollback)
+   DCL：数据控制语言（grant、revoke)
