@@ -19,3 +19,7 @@ windows 平台
    DDL：数据定义语言（createt、drop、alter）->针对表的结构操作
    TCL：事务控制语言（commit、rollback)
    DCL：数据控制语言（grant、revoke)
+5、表的调入
+   source + 文件绝对路径（不要有中文）
+6、查看表中中数据
+   select * from + 表格名称   
