@@ -9,3 +9,7 @@ windows 平台
 2、用户登录与退与
    mysql -uroot -p
    exit
+3、表的基本操作
+   show databases;  查看所有表
+   use database xxx;  使用xxx数据库表
+   
